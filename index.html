@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Муж на час Тараз | Быстрый ремонт и помощь по дому</title>
+    <meta name="description" content="Муж на час в Таразе. Срочный ремонт, сантехника, электрика, сборка мебели. Выезд за 30 минут. Гарантия качества.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Шапка */
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+        
+        .phone {
+            font-size: 20px;
+            font-weight: bold;
+            background: #ff6b6b;
+            padding: 10px 20px;
+            border-radius: 30px;
+            text-decoration: none;
+            color: white;
+            transition: transform 0.3s;
+        }
+        
+        .phone:hover {
+            transform: scale(1.05);
+        }
+        
+        /* Герой-секция */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%23667eea" width="1200" height="600"/><path fill="%23764ba2" d="M0 300L50 325L100 300L150 275L200 300L250 325L300 300L350 275L400 300L450 325L500 300L550 275L600 300L650 325L700 300L750 275L800 300L850 325L900 300L950 275L1000 300L1050 325L1100 300L1150 275L1200 300V600H0V300Z"/></svg>');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 150px 0 100px;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .hero p {
+            font-size: 24px;
+            margin-bottom: 30px;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: #ff6b6b;
+            color: white;
+            padding: 15px 40px;
+            font-size: 20px;
+            border-radius: 50px;
+            text-decoration: none;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(255,107,107,0.4);
+        }
+        
+        .cta-button:hover {
+            background: #ff5252;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(255,107,107,0.6);
+        }
+        
+        /* Преимущества */
+        .features {
+            padding: 80px 0;
+            background: #f8f9fa;
+        }
+        
+        .features h2 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 50px;
+            color: #333;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .feature-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .feature-icon {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+        
+        /* Услуги */
+        .services {
+            padding: 80px 0;
+        }
+        
+        .services h2 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 50px;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .service-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            transition: transform 0.3s;
+        }
+        
+        .service-card:hover {
+            transform: scale(1.05);
+        }
+        
+        .service-card h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+        
+        /* Как работаем */
+        .process {
+            padding: 80px 0;
+            background: #f8f9fa;
+        }
+        
+        .process h2 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 50px;
+        }
+        
+        .steps {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        
+        .step {
+            text-align: center;
+            max-width: 250px;
+        }
+        
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background: #667eea;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: bold;
+            margin: 0 auto 20px;
+        }
+        
+        /* Контакты */
+        .contact {
+            padding: 80px 0;
+            background: #333;
+            color: white;
+            text-align: center;
+        }
+        
+        .contact h2 {
+            font-size: 36px;
+            margin-bottom: 30px;
+        }
+        
+        .contact-info {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .contact-phone {
+            font-size: 32px;
+            color: #ff6b6b;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        /* Футер */
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+        
+        /* Адаптивность */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+            
+            .hero p {
+                font-size: 18px;
+            }
+            
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">🔧 Муж на час Тараз</div>
+                <a href="tel:+77053863631" class="phone">📞 +7 (700) 123-45-67</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Муж на час в Таразе</h1>
+            <p>Быстрый ремонт, сантехника, электрика, сборка мебели<br>Выезд мастера за 30 минут!</p>
+            <a href="tel:+77053863631" class="cta-button">Позвонить сейчас</a>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2>Почему выбирают нас</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Быстрый выезд</h3>
+                    <p>Приедем в течение 30-60 минут или в удобное для вас время</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Честные цены</h3>
+                    <p>Фиксированная стоимость работ. Никаких скрытых платежей</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Гарантия качества</h3>
+                    <p>Гарантия на все виды работ до 1 года</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">👨‍🔧</div>
+                    <h3>Опытные мастера</h3>
+                    <p>Только проверенные специалисты с опытом от 5 лет</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services">
+        <div class="container">
+            <h2>Наши услуги</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>🔧 Сантехника</h3>
+                    <p>Установка и ремонт смесителей, унитазов, ванн. Устранение протечек. Замена труб.</p>
+                </div>
+                <div class="service-card">
+                    <h3>⚡ Электрика</h3>
+                    <p>Замена розеток и выключателей. Установка люстр. Ремонт проводки.</p>
+                </div>
+                <div class="service-card">
+                    <h3>🪑 Сборка мебели</h3>
+                    <p>Сборка и разборка мебели любой сложности. Кухни, шкафы, кровати.</p>
+                </div>
+                <div class="service-card">
+                    <h3>🔨 Мелкий ремонт</h3>
+                    <p>Вешание полок, картин, зеркал. Установка карнизов. Ремонт дверей.</p>
+                </div>
+                <div class="service-card">
+                    <h3>❄️ Бытовая техника</h3>
+                    <p>Установка и подключение стиральных машин, посудомоек, водонагревателей.</p>
+                </div>
+                <div class="service-card">
+                    <h3>🏠 Домашний мастер</h3>
+                    <p>Любые работы по дому. Помощь в переезде. Уборка территории.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="process">
+        <div class="container">
+            <h2>Как мы работаем</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Звонок</h3>
+                    <p>Вы звоните или оставляете заявку. Описываете проблему.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Оценка</h3>
+                    <p>Мы называем стоимость работ заранее. Без сюрпризов.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Выезд</h3>
+                    <p>Мастер приезжает вовремя с необходимым инструментом.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Работа</h3>
+                    <p>Выполняем работу качественно и убираем за собой.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact">
+        <div class="container">
+            <h2>Свяжитесь с нами</h2>
+            <div class="contact-info">
+                <p>📍 г. Тараз, выезд по всему городу</p>
+                <p>🕐 Работаем ежедневно с 8:00 до 22:00</p>
+                <p>📞 Без выходных и праздников</p>
+            </div>
+            <a href="tel:+77001234567" class="contact-phone">+7 (700) 123-45-67</a>
+            <br><br>
+            <a href="tel:+77001234567" class="cta-button">Позвонить мастеру</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Муж на час Тараз. Все права защищены.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
